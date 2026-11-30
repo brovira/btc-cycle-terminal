@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-23",
+  "date": "2026-11-30",
   "phase": "Bajista",
   "signals": {
     "strong_buy": false,
@@ -8,6 +8,6 @@
     "mvrv_z_out_of_green": false,
     "reclaim_bmsb": false
   },
-  "price": 60006.74,
-  "checked_at": "2026-11-29T16:44:11.975711Z"
+  "price": 58314.23,
+  "checked_at": "2026-11-30T20:51:05.357976Z"
 }
