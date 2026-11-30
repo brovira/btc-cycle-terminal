@@ -521,7 +521,36 @@
         "fng": 11,
         "halv_week": 135.4
       }
+    },
+    {
+      "date": "2026-11-30",
+      "price": 58954.95,
+      "lit": 3,
+      "tot": 4,
+      "action": "Comprar por niveles",
+      "stances": {
+        "lmec": "in",
+        "cowen": "in",
+        "ocm": "dca"
+      },
+      "signals": {
+        "price_le_200w": true,
+        "rsi_34_50": false,
+        "mvrv_green": null,
+        "price_le_realized": null,
+        "fear": true,
+        "cycle_window": true
+      },
+      "metrics": {
+        "bmsb": 73308.97,
+        "ma200": 68538.61,
+        "realized": null,
+        "mvrv_z": null,
+        "rsi": 33.6,
+        "fng": 19,
+        "halv_week": 136.4
+      }
     }
   ],
-  "updated_at": "2026-11-23T20:52:15.064447Z"
+  "updated_at": "2026-11-30T21:57:49.553462Z"
 }
