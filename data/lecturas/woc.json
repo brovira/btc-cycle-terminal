@@ -1,42 +1,81 @@
 {
  "agente": "woc",
  "nombre": "Glassnode · Week On-Chain",
- "fuente_fecha": "2026-11-18",
+ "fuente_fecha": "2026-12-01",
  "fuentes": [
-  "20261118-book-churn.md"
+  "20261201-the-week-onchain-week-48-2026.md"
  ],
- "titulo": "Book Churn — How Fast the Order Book Is Being Rewritten",
- "tendencia": "neutral",
- "horizonte": "dias",
- "escenario": "No es un informe de mercado sino un artículo metodológico sobre la métrica Book Churn (frecuencia de revisión de niveles del order book en Binance perps). No da escenario de precio ni niveles de cost basis. Un zscore ≥ 2 precede una hora de volatilidad superior a la mediana ~63% de las veces (base 50%), sin dirección.",
+ "titulo": "The Week On-Chain — Fear at the Floor (Week 48, 2026)",
+ "tendencia": "alcista",
+ "horizonte": "semanas",
+ "escenario": "BTC (~$61K) testea la banda $54K–$59K, que ha actuado como soporte en cada caída desde 2024; Glassnode se inclina alcista mientras se mantenga. Confirmación: cierre semanal sobre la media de 200 semanas (~$68K) con vuelta de entradas ETF. Invalidación: cierre semanal bajo $54K, que pondría el Realized Price (~$53K) a la vista y podría abrir una tendencia bajista multianual.",
  "rango_esperado": {
-  "bajo": null,
-  "alto": null,
-  "base": "No aplica: el informe no da rango de precio."
+  "bajo": 54000,
+  "alto": 68000,
+  "base": "Banda de soporte $54K–$59K (suelo; invalidación bajo $54K, Realized Price ~$53K) hasta la media de 200 semanas ~$68K (nivel a recuperar). No es un rango de precio explícito del informe, sino los niveles que marca."
  },
- "regimen_leverage": null,
+ "regimen_leverage": "Opciones: skew a 3 meses en niveles de FTX/3AC (miedo en puts largos) pero IV ~1 pto por debajo de la RV (no descuenta movimiento extra); OI de futuros CME en mínimos desde nov-2023; shorts de hedge funds en CME a mínimos desde mar-2023 (cierre de basis trade).",
  "accion_lp": null,
  "niveles": {
   "sth_cost_basis": null,
   "true_market_mean": null,
-  "realized_price": null,
-  "soporte": null,
-  "resistencia": null,
+  "realized_price": 53000,
+  "soporte": 54000,
+  "resistencia": 68000,
   "sth_menos_1s": null,
   "sth_mas_1s": null
  },
- "accion": "Ninguna recomendación operativa: presenta Book Churn como indicador de actividad/volatilidad a corto plazo que iguala pero no supera una señal causal de rango de precio.",
- "para_mis_lps": "No aplica directamente a rangos de liquidez concentrada; como mucho, un churn alto indicaría mayor probabilidad de volatilidad en la hora siguiente (sin dirección), pero el propio artículo declara que no se evaluó uso de trading ni ejecución.",
+ "accion": "Sesgo alcista mientras el precio mantenga la banda $54K–$59K; espera confirmación sobre ~$68K y se pone en alerta ante cierre semanal bajo $54K.",
+ "para_mis_lps": "No da recomendación de LP. Implícitamente, el rango útil se sitúa entre ~$54K (invalidación) y ~$68K (200WMA), y una IV por debajo de la RV sugiere que las opciones no esperan más volatilidad; un cierre semanal bajo $54K sería la señal de riesgo para rangos concentrados.",
  "citas": [
-  "Churn peaks with the price move; it does not lead it and has no direction.",
-  "It shifts odds, not a forecast.",
-  "No trading or execution use evaluated."
+  "Net: lean bullish while price holds the band.",
+  "a weekly close below $54K breaks the band, brings the Realized Price (~$53K) into view, and could start a multi-year downtrend.",
+  "Eight straight lower weekly closes since mid-October."
  ],
- "confianza": "baja",
- "cambios_vs_anterior": "La lectura anterior (4 nov) tenía escenario y niveles ($73K-$87K, STH CB $75.7K); este informe no aporta visión de precio ni niveles, así que se mantiene vigente la lectura previa sin cambios y aquí van en null.",
+ "confianza": "media",
+ "cambios_vs_anterior": "La lectura anterior (18-nov) era metodológica sin escenario ni niveles; ahora hay postura alcista condicionada con niveles concretos ($54K–$59K, $68K, Realized Price ~$53K).",
  "cadencia_dias": 7,
- "actualizado": "2026-11-20T15:46:01+00:00",
+ "actualizado": "2026-12-04T15:21:42+00:00",
  "historial": [
+  {
+   "agente": "woc",
+   "nombre": "Glassnode · Week On-Chain",
+   "fuente_fecha": "2026-11-18",
+   "fuentes": [
+    "20261118-book-churn.md"
+   ],
+   "titulo": "Book Churn — How Fast the Order Book Is Being Rewritten",
+   "tendencia": "neutral",
+   "horizonte": "dias",
+   "escenario": "No es un informe de mercado sino un artículo metodológico sobre la métrica Book Churn (frecuencia de revisión de niveles del order book en Binance perps). No da escenario de precio ni niveles de cost basis. Un zscore ≥ 2 precede una hora de volatilidad superior a la mediana ~63% de las veces (base 50%), sin dirección.",
+   "rango_esperado": {
+    "bajo": null,
+    "alto": null,
+    "base": "No aplica: el informe no da rango de precio."
+   },
+   "regimen_leverage": null,
+   "accion_lp": null,
+   "niveles": {
+    "sth_cost_basis": null,
+    "true_market_mean": null,
+    "realized_price": null,
+    "soporte": null,
+    "resistencia": null,
+    "sth_menos_1s": null,
+    "sth_mas_1s": null
+   },
+   "accion": "Ninguna recomendación operativa: presenta Book Churn como indicador de actividad/volatilidad a corto plazo que iguala pero no supera una señal causal de rango de precio.",
+   "para_mis_lps": "No aplica directamente a rangos de liquidez concentrada; como mucho, un churn alto indicaría mayor probabilidad de volatilidad en la hora siguiente (sin dirección), pero el propio artículo declara que no se evaluó uso de trading ni ejecución.",
+   "citas": [
+    "Churn peaks with the price move; it does not lead it and has no direction.",
+    "It shifts odds, not a forecast.",
+    "No trading or execution use evaluated."
+   ],
+   "confianza": "baja",
+   "cambios_vs_anterior": "La lectura anterior (4 nov) tenía escenario y niveles ($73K-$87K, STH CB $75.7K); este informe no aporta visión de precio ni niveles, así que se mantiene vigente la lectura previa sin cambios y aquí van en null.",
+   "cadencia_dias": 7,
+   "actualizado": "2026-11-20T15:46:01+00:00"
+  },
   {
    "agente": "woc",
    "nombre": "Glassnode · Week On-Chain",
