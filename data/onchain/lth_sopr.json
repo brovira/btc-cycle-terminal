@@ -2,14 +2,10 @@
   "metric": "lth_sopr",
   "source": "https://bitcoin-data.com/v1/lth-sopr",
   "points": 1454,
-  "ultimo": "2026-11-27",
+  "ultimo": "2026-11-28",
   "diasDesdeUltimo": 7,
   "rancio": true,
   "series": [
-    {
-      "date": "2022-12-04",
-      "value": 0.429
-    },
     {
       "date": "2022-12-05",
       "value": 0.4152
@@ -5821,6 +5817,10 @@
     {
       "date": "2026-11-27",
       "value": 0.7625
+    },
+    {
+      "date": "2026-11-28",
+      "value": 1.1489
     }
   ]
 }
