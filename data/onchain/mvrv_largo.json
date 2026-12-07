@@ -3,7 +3,7 @@
   "source": "coinmetrics-community",
   "formula": "MVRV ratio (CapMVRVCur) directo de Coin Metrics",
   "validado_vs_bgeometrics": null,
-  "points": 5818,
+  "points": 5819,
   "series": [
     {
       "date": "2011-01-01",
@@ -23276,6 +23276,10 @@
     {
       "date": "2026-12-05",
       "value": 0.826955
+    },
+    {
+      "date": "2026-12-06",
+      "value": 0.895177
     }
   ]
 }
