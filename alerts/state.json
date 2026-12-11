@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "phase": "Bajista",
+  "phase": "Suelo/Acumulacion",
   "signals": {
     "strong_buy": false,
     "macd_bull_cross_neg": false,
@@ -8,6 +8,6 @@
     "mvrv_z_out_of_green": false,
     "reclaim_bmsb": false
   },
-  "price": 50261.04,
-  "checked_at": "2026-12-09T23:06:14.158470Z"
+  "price": 47319.02,
+  "checked_at": "2026-12-11T01:07:51.756032Z"
 }
