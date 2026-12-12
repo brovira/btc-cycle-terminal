@@ -2,14 +2,10 @@
   "metric": "true_market_mean",
   "source": "https://bitcoin-data.com/v1/true-market-mean",
   "points": 1455,
-  "ultimo": "2026-12-04",
+  "ultimo": "2026-12-05",
   "diasDesdeUltimo": 7,
   "rancio": true,
   "series": [
-    {
-      "date": "2022-12-11",
-      "value": 29512.05
-    },
     {
       "date": "2022-12-12",
       "value": 29504.4
@@ -5825,6 +5821,10 @@
     {
       "date": "2026-12-04",
       "value": 75957.86
+    },
+    {
+      "date": "2026-12-05",
+      "value": 75306.03
     }
   ]
 }
