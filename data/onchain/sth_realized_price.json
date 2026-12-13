@@ -2,14 +2,10 @@
   "metric": "sth_realized_price",
   "source": "https://bitcoin-data.com/v1/sth-realized-price",
   "points": 1446,
-  "ultimo": "2026-12-05",
+  "ultimo": "2026-12-06",
   "diasDesdeUltimo": 7,
   "rancio": true,
   "series": [
-    {
-      "date": "2022-12-12",
-      "value": 18716.54
-    },
     {
       "date": "2022-12-13",
       "value": 18729.15
@@ -5789,6 +5785,10 @@
     {
       "date": "2026-12-05",
       "value": 66969.24
+    },
+    {
+      "date": "2026-12-06",
+      "value": 65208.47
     }
   ]
 }
