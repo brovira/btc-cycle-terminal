@@ -1,46 +1,26 @@
 {
   "_como_se_actualiza": "AUTOMÁTICO desde jul-2026: ingesta/sync_woc.py lee la recomendación del pipeline semanal del repo privado (DeFi-Tracker) y la traduce a este formato. Workflow: sync-woc.yml, jueves 14:00 UTC (1h después del pipeline).",
   "_pendiente_agente": "`fiabilidad_tipo` se asigna por heurística de palabras clave y `cambios_de_fiabilidad` queda vacío: eso lo calibra el agente glassnode_tactico contra track_record.md.",
-  "updated": "2026-12-01",
-  "woc_fecha": "2026-12-01",
-  "woc_titulo": "Fear at the Floor",
+  "updated": "2026-12-15",
+  "woc_fecha": "2026-12-15",
+  "woc_titulo": "The Price of Money",
   "fuentes": [
-    "2026-12-01-the-week-onchain-week-48-2026.md",
-    "recomendaciones.jsonl (pipeline semanal, DeFi-Tracker)",
-    "claude -p con la suscripcion (CLAUDE_CODE_OAUTH_TOKEN), sin ANTHROPIC_API_KEY"
+    "2026-12-15-the-week-onchain-week-50-2026.md",
+    "recomendaciones.jsonl (pipeline semanal, DeFi-Tracker)"
   ],
-  "resumen": "El mercado está limpio y muy cubierto: no hay longs apinados, el OI institucional en CME está en mínimos y los puts a largo plazo se compran con agresividad. Los offside son los vendedores y quienes cerraron coberturas tarde, además de los ETF holders (~25% en pérdidas); el desmontaje del basis trade añade venta mecánica sin visión direccional. Los compradores on-chain de todos los tamaños absorbieron la caída, pero no hay entradas de ETF todavía.",
-  "que_hacemos": "<b>Acción de LP: ENSANCHAR</b> · régimen de leverage: <b>reseteando</b> · confianza: media.<br>El leverage está reseteado y el sentimiento es extremo (4 de 9 señales de suelo), lo que respalda el soporte de $54K-$59K, pero el VRP ≈ -1 (vol que se realiza más que la implícita), el skew defensivo a 3M y la ausencia de entradas de ETF no permiten estrechar el rango. No hay confluencia de leverage extremo para SALIR mientras el precio se mantenga sobre la banda.",
-  "niveles": [
-    {
-      "k": "Realized Price (suelo del ciclo)",
-      "v": "$53.000"
-    },
-    {
-      "k": "Estante de demanda (soporte)",
-      "v": "$54.000"
-    },
-    {
-      "k": "Muro de oferta (resistencia)",
-      "v": "$68.000"
-    }
-  ],
-  "metricas": "Skew 3M de opciones en niveles solo vistos en 3AC/FTX 2022 y en las caídas de feb y jun 2026 (fuerte demanda de puts a largo plazo); IV ~1 pto por debajo de la vol realizada 1M (VRP ≈ -1; habitual +3); punto medio del rango implícito plano hasta la reunión de la Fed y el vencimiento del 25-dic; OI de futuros CME en mínimo desde nov-2023; posiciones cortas de fondos en CME -50% desde octubre (mínimo desde mar-2023, desmontaje del basis trade). Sin funding, put/call ni max pain.",
+  "resumen": "Pendiente de análisis (sin API key o error de API).",
+  "que_hacemos": "<b>Acción de LP: PENDIENTE</b> · régimen de leverage: <b>?</b> · confianza: baja.<br>—",
+  "niveles": [],
+  "metricas": "—",
   "llamadas_abiertas": [
     {
-      "llamada": "Un cierre semanal bajo $54K (rotura de la banda, con el Realized Price de ~$53K en juego) pasaría a SALIR; un cierre semanal sobre la media de 200 semanas (~$68K) con retorno de entradas de ETF y VRP positivo permitiría pasar a FARMEAR.",
+      "llamada": "—",
       "tipo": "señal a vigilar (del WoC)",
-      "fiabilidad_tipo": "posicionamiento + nivel on-chain — 8/10 histórico",
+      "fiabilidad_tipo": "sin clasificar — pendiente de que el agente lo calibre",
       "criterio_exito": "se evalúa el jueves siguiente: narrativa del WoC nuevo + movimiento real de precio",
       "estado": "pendiente"
     }
   ],
-  "evaluadas_recientes": [
-    {
-      "llamada": "Un cierre diario bajo $58.5K (mínimo de cierre de junio) pasaría a SALIR con objetivo en el Realized Price de $53.2K y el cluster de longs de $51.5K; entradas de ETFs y compras netas en Coinbase con precio sostenido sobre $60K–$64K permitirían pasar a FARMEAR.",
-      "veredicto": "PARCIAL",
-      "nota": "ENSANCHAR fue prudente: el cierre mínimo de noviembre (~$59K) se mantuvo en la banda y el precio rebotó a ~$61K, sin perderse $58.5K ni el Realized Price. Pero la caída previa hasta ~$55K ya había castigado el LP estrecho y la señal de SALIR no se activó, así que el acierto es solo parcial."
-    }
-  ],
+  "evaluadas_recientes": [],
   "cambios_de_fiabilidad": ""
 }
