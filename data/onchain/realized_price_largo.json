@@ -3,7 +3,7 @@
   "source": "coinmetrics-community (derivado)",
   "formula": "realized price DERIVADO: (CapMrktCurUSD/CapMVRVCur)/SplyCur",
   "validado_vs_bgeometrics": "2025-01-01: 41.014 vs 41.014 (desv\u00edo 0,0%)",
-  "points": 5828,
+  "points": 5829,
   "series": [
     {
       "date": "2011-01-01",
@@ -23316,6 +23316,10 @@
     {
       "date": "2026-12-15",
       "value": 50675.4325
+    },
+    {
+      "date": "2026-12-16",
+      "value": 50299.8624
     }
   ]
 }
