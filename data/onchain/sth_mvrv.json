@@ -2,14 +2,10 @@
   "metric": "sth_mvrv",
   "source": "https://bitcoin-data.com/v1/sth-mvrv",
   "points": 1455,
-  "ultimo": "2026-12-12",
+  "ultimo": "2026-12-13",
   "diasDesdeUltimo": 7,
   "rancio": true,
   "series": [
-    {
-      "date": "2022-12-19",
-      "value": 0.8841
-    },
     {
       "date": "2022-12-20",
       "value": 0.9082
@@ -5825,6 +5821,10 @@
     {
       "date": "2026-12-12",
       "value": 0.7749
+    },
+    {
+      "date": "2026-12-13",
+      "value": 0.7772
     }
   ]
 }
