@@ -2,14 +2,10 @@
   "metric": "mvrv_zscore",
   "source": "https://bitcoin-data.com/v1/mvrv-zscore",
   "points": 1455,
-  "ultimo": "2026-12-13",
+  "ultimo": "2026-12-14",
   "diasDesdeUltimo": 7,
   "rancio": true,
   "series": [
-    {
-      "date": "2022-12-20",
-      "value": -0.2136
-    },
     {
       "date": "2022-12-21",
       "value": -0.2197
@@ -5825,6 +5821,10 @@
     {
       "date": "2026-12-13",
       "value": -0.1048
+    },
+    {
+      "date": "2026-12-14",
+      "value": -0.1643
     }
   ]
 }
