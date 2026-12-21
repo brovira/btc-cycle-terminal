@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "phase": "Suelo/Acumulacion",
   "signals": {
     "strong_buy": false,
@@ -8,6 +8,6 @@
     "mvrv_z_out_of_green": false,
     "reclaim_bmsb": false
   },
-  "price": 46479.65,
-  "checked_at": "2026-12-20T14:05:31.491288Z"
+  "price": 45038.95,
+  "checked_at": "2026-12-21T17:36:35.868534Z"
 }
