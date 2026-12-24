@@ -2,14 +2,10 @@
   "metric": "realized_profit",
   "source": "https://bitcoin-data.com/v1/realized-profit",
   "points": 1461,
-  "ultimo": "2026-12-22",
+  "ultimo": "2026-12-23",
   "diasDesdeUltimo": 1,
   "rancio": false,
   "series": [
-    {
-      "date": "2022-12-23",
-      "value": 45191887.25
-    },
     {
       "date": "2022-12-24",
       "value": 17004404.06
@@ -5849,6 +5845,10 @@
     {
       "date": "2026-12-22",
       "value": 872845434.28
+    },
+    {
+      "date": "2026-12-23",
+      "value": 404136231.91
     }
   ]
 }
