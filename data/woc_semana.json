@@ -1,11 +1,11 @@
 {
   "_como_se_actualiza": "AUTOMÁTICO desde jul-2026: ingesta/sync_woc.py lee la recomendación del pipeline semanal del repo privado (DeFi-Tracker) y la traduce a este formato. Workflow: sync-woc.yml, jueves 14:00 UTC (1h después del pipeline).",
   "_pendiente_agente": "`fiabilidad_tipo` se asigna por heurística de palabras clave y `cambios_de_fiabilidad` queda vacío: eso lo calibra el agente glassnode_tactico contra track_record.md.",
-  "updated": "2026-12-15",
-  "woc_fecha": "2026-12-15",
-  "woc_titulo": "The Price of Money",
+  "updated": "2026-12-22",
+  "woc_fecha": "2026-12-22",
+  "woc_titulo": "Holiday Range",
   "fuentes": [
-    "2026-12-15-the-week-onchain-week-50-2026.md",
+    "2026-12-22-the-week-onchain-week-51-2026.md",
     "recomendaciones.jsonl (pipeline semanal, DeFi-Tracker)"
   ],
   "resumen": "Pendiente de análisis (sin API key o error de API).",
