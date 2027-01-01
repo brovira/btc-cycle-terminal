@@ -2,14 +2,10 @@
   "metric": "realized_loss",
   "source": "https://bitcoin-data.com/v1/realized-loss",
   "points": 1461,
-  "ultimo": "2026-12-30",
+  "ultimo": "2026-12-31",
   "diasDesdeUltimo": 1,
   "rancio": false,
   "series": [
-    {
-      "date": "2022-12-31",
-      "value": -825431128.01
-    },
     {
       "date": "2023-01-01",
       "value": -446787253.89
@@ -5849,6 +5845,10 @@
     {
       "date": "2026-12-30",
       "value": -681864443.19
+    },
+    {
+      "date": "2026-12-31",
+      "value": -834148108.58
     }
   ]
 }

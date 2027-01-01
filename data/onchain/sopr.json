@@ -2,14 +2,10 @@
   "metric": "sopr",
   "source": "https://bitcoin-data.com/v1/sopr",
   "points": 1455,
-  "ultimo": "2026-12-24",
+  "ultimo": "2026-12-25",
   "diasDesdeUltimo": 7,
   "rancio": true,
   "series": [
-    {
-      "date": "2022-12-31",
-      "value": 0.9283
-    },
     {
       "date": "2023-01-01",
       "value": 0.9936
@@ -5825,6 +5821,10 @@
     {
       "date": "2026-12-24",
       "value": 0.9898
+    },
+    {
+      "date": "2026-12-25",
+      "value": 0.9981
     }
   ]
 }
